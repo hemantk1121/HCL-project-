@@ -1,0 +1,53 @@
+Student_ID,Student_Name,Department,Semester,Subject,Internal_Marks,External_Marks,Exam_Status
+ABES101,Aarav Sharma,CSE,Sem 3,Data Structures,28,69,Present
+ABES102,Ananya Verma,CSE,Sem 3,Data Structures,25,58,Present
+ABES103,Rohan Gupta,IT,Sem 3,Data Structures,28,66,Present
+ABES104,Priya Singh,IT,Sem 3,Data Structures,22,52,Present
+ABES105,Kabir Mehta,ECE,Sem 3,Data Structures,24,57,Present
+ABES105,Kabir Mehta,ECE,Sem 3,Data Structures,24,57,Present
+ABES106,Sneha Patel,ECE,Sem 3,Data Structures,19,43,Present
+ABES107,Aditya Joshi,ME,Sem 3,Data Structures,16,38,Present
+ABES108,Ishita Nair,CSE,Sem 4,Data Structures,26,60,Present
+ABES109,Vikram Rao,IT,Sem 4,Data Structures,21,47,Present
+ABES110,Neha Kulkarni,ME,Sem 4,Data Structures,16,0,Absent
+ABES111,Arjun Malhotra,CSE,Sem 3,DBMS,27,65,Present
+ABES112,Pooja Reddy,CSE,Sem 3,DBMS,24,61,Present
+ABES113,Siddharth Jain,IT,Sem 3,DBMS,23,55,Present
+ABES114,Meera Iyer,IT,Sem 3,DBMS,,54,Present
+ABES115,Karan Kapoor,ECE,Sem 3,DBMS,20,48,Present
+ABES116,Divya Tiwari,ECE,Sem 4,DBMS,25,62,Present
+ABES117,Rahul Saxena,ME,Sem 4,DBMS,18,40,Present
+ABES118,Tanvi Desai,CSE,Sem 4,DBMS,29,66,Present
+ABES119,Nikhil Bansal,IT,Sem 4,DBMS,15,31,Present
+ABES120,Riya Chatterjee,ME,Sem 4,DBMS,21,50,Present
+ABES121,Devansh Mishra,CSE,Sem 3,Operating Systems,26,64,Present
+ABES122,Kavya Agarwal,CSE,Sem 3,Operating Systems,22,56,Present
+ABES122,Kavya Agarwal,CSE,Sem 3,Operating Systems,22,56,Present
+ABES123,Harsh Vardhan,IT,Sem 3,Operating Systems,19,46,Present
+ABES124,Shreya Pandey,IT,Sem 3,Operating Systems,27,67,Present
+ABES125,Yash Srivastava,ECE,Sem 3,Operating Systems,21,51,Present
+ABES126,Aditi Chauhan,ECE,Sem 4,Operating Systems,14,29,Present
+ABES127,Manish Yadav,ME,Sem 4,Operating Systems,23,54,Present
+ABES128,Simran Kaur,ME,Sem 4,Operating Systems,14,0,Absent
+ABES129,Pranav Dubey,CSE,Sem 4,Operating Systems,25,59,Present
+ABES130,Nandini Bose,IT,Sem 4,Operating Systems,20,45,Present
+ABES131,Tushar Sinha,CSE,Sem 3,Python Programming,29,67,Present
+ABES132,Kritika Bhatt,CSE,Sem 3,Python Programming,26,57,Present
+ABES133,Varun Khanna,IT,Sem 3,Python Programming,24,52,Present
+ABES134,Swati Menon,ECE,Sem 3,Python Programming,22,49,Present
+ABES135,Gaurav Tripathi,ECE,Sem 3,Python Programming,17,36,Present
+ABES136,Pallavi Kulkarni,ME,Sem 4,Python Programming,21,49,Present
+ABES137,Akash Choudhary,CSE,Sem 4,Python Programming,25,,Present
+ABES138,Bhavna Arora,IT,Sem 4,Python Programming,27,63,Present
+ABES139,Deepak Goyal,ECE,Sem 4,Python Programming,15,30,Present
+ABES140,Muskan Sethi,ME,Sem 4,Python Programming,23,56,Present
+ABES141,Saurabh Mishra,CSE,Sem 3,Computer Networks,26,59,Present
+ABES142,Aishwarya Pillai,IT,Sem 3,Computer Networks,24,54,Present
+ABES143,Vivek Kulkarni,ECE,Sem 3,Computer Networks,20,44,Present
+ABES144,Komal Thakur,ME,Sem 3,Computer Networks,18,0,Absent
+ABES145,Rajat Verma,CSE,Sem 4,Computer Networks,28,63,Present
+ABES146,Preeti Sharma,IT,Sem 4,Computer Networks,23,52,Present
+ABES147,Mohit Aggarwal,ECE,Sem 4,Computer Networks,16,32,Present
+ABES148,Zoya Khan,CSE,Sem 4,Computer Networks,27,61,Present
+ABES149,Abhishek Rawat,ME,Sem 4,Computer Networks,19,41,Present
+ABES150,Sakshi Gupta,ECE,Sem 4,Computer Networks,22,50,Present

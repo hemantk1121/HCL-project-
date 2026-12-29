@@ -1,0 +1,51 @@
+Student_ID,Student_Name,Department,Semester,Subject,Internal_Marks,External_Marks,Exam_Status,Total_Classes,Classes_Attended,Attendance,Total_Marks,Percentage,Grade,Result,Attendance_Status,Rank
+ABES101,Aarav Sharma,CSE,Sem 3,Data Structures,28,69,Present,100,94,94,97,97.0,A+,Pass,Eligible,1
+ABES102,Ananya Verma,CSE,Sem 3,Data Structures,25,58,Present,100,88,88,83,83.0,A,Pass,Eligible,16
+ABES103,Rohan Gupta,IT,Sem 3,Data Structures,28,66,Present,100,92,92,94,94.0,A+,Pass,Eligible,4
+ABES104,Priya Singh,IT,Sem 3,Data Structures,22,52,Present,100,81,81,74,74.0,B,Pass,Eligible,28
+ABES105,Kabir Mehta,ECE,Sem 3,Data Structures,24,57,Present,100,85,85,81,81.0,A,Pass,Eligible,18
+ABES106,Sneha Patel,ECE,Sem 3,Data Structures,19,43,Present,100,78,78,62,62.0,C,Pass,Eligible,39
+ABES107,Aditya Joshi,ME,Sem 3,Data Structures,16,38,Present,100,68,68,54,54.0,D,Pass,Low Attendance,42
+ABES108,Ishita Nair,CSE,Sem 4,Data Structures,26,60,Present,100,82,82,86,86.0,A,Pass,Eligible,12
+ABES109,Vikram Rao,IT,Sem 4,Data Structures,21,47,Present,100,79,79,68,68.0,C,Pass,Eligible,34
+ABES110,Neha Kulkarni,ME,Sem 4,Data Structures,16,0,Absent,100,58,58,16,16.0,AB,Absent,Low Attendance,49
+ABES111,Arjun Malhotra,CSE,Sem 3,DBMS,27,65,Present,100,91,91,92,92.0,A+,Pass,Eligible,6
+ABES112,Pooja Reddy,CSE,Sem 3,DBMS,24,61,Present,100,86,86,85,85.0,A,Pass,Eligible,13
+ABES113,Siddharth Jain,IT,Sem 3,DBMS,23,55,Present,100,83,83,78,78.0,B,Pass,Eligible,21
+ABES114,Meera Iyer,IT,Sem 3,DBMS,23,54,Present,100,80,80,77,77.0,B,Pass,Eligible,24
+ABES115,Karan Kapoor,ECE,Sem 3,DBMS,20,48,Present,100,72,72,68,68.0,C,Pass,Low Attendance,34
+ABES116,Divya Tiwari,ECE,Sem 4,DBMS,25,62,Present,100,89,89,87,87.0,A,Pass,Eligible,11
+ABES117,Rahul Saxena,ME,Sem 4,DBMS,18,40,Present,100,75,75,58,58.0,D,Pass,Eligible,41
+ABES118,Tanvi Desai,CSE,Sem 4,DBMS,29,66,Present,100,96,96,95,95.0,A+,Pass,Eligible,3
+ABES119,Nikhil Bansal,IT,Sem 4,DBMS,15,31,Present,100,64,64,46,46.0,F,Fail,Low Attendance,45
+ABES120,Riya Chatterjee,ME,Sem 4,DBMS,21,50,Present,100,77,77,71,71.0,B,Pass,Eligible,31
+ABES121,Devansh Mishra,CSE,Sem 3,Operating Systems,26,64,Present,100,90,90,90,90.0,A+,Pass,Eligible,8
+ABES122,Kavya Agarwal,CSE,Sem 3,Operating Systems,22,56,Present,100,84,84,78,78.0,B,Pass,Eligible,21
+ABES123,Harsh Vardhan,IT,Sem 3,Operating Systems,19,46,Present,100,74,74,65,65.0,C,Pass,Low Attendance,36
+ABES124,Shreya Pandey,IT,Sem 3,Operating Systems,27,67,Present,100,93,93,94,94.0,A+,Pass,Eligible,4
+ABES125,Yash Srivastava,ECE,Sem 3,Operating Systems,21,51,Present,100,82,82,72,72.0,B,Pass,Eligible,29
+ABES126,Aditi Chauhan,ECE,Sem 4,Operating Systems,14,29,Present,100,61,61,43,43.0,F,Fail,Low Attendance,47
+ABES127,Manish Yadav,ME,Sem 4,Operating Systems,23,54,Present,100,87,87,77,77.0,B,Pass,Eligible,24
+ABES128,Simran Kaur,ME,Sem 4,Operating Systems,14,0,Absent,100,55,55,14,14.0,AB,Absent,Low Attendance,50
+ABES129,Pranav Dubey,CSE,Sem 4,Operating Systems,25,59,Present,100,88,88,84,84.0,A,Pass,Eligible,15
+ABES130,Nandini Bose,IT,Sem 4,Operating Systems,20,45,Present,100,76,76,65,65.0,C,Pass,Eligible,36
+ABES131,Tushar Sinha,CSE,Sem 3,Python Programming,29,67,Present,100,95,95,96,96.0,A+,Pass,Eligible,2
+ABES132,Kritika Bhatt,CSE,Sem 3,Python Programming,26,57,Present,100,85,85,83,83.0,A,Pass,Eligible,16
+ABES133,Varun Khanna,IT,Sem 3,Python Programming,24,52,Present,100,82,82,76,76.0,B,Pass,Eligible,26
+ABES134,Swati Menon,ECE,Sem 3,Python Programming,22,49,Present,100,80,80,71,71.0,B,Pass,Eligible,31
+ABES135,Gaurav Tripathi,ECE,Sem 3,Python Programming,17,36,Present,100,70,70,53,53.0,D,Pass,Low Attendance,43
+ABES136,Pallavi Kulkarni,ME,Sem 4,Python Programming,21,49,Present,100,78,78,70,70.0,B,Pass,Eligible,33
+ABES137,Akash Choudhary,CSE,Sem 4,Python Programming,25,54,Present,100,84,84,79,79.0,B,Pass,Eligible,19
+ABES138,Bhavna Arora,IT,Sem 4,Python Programming,27,63,Present,100,91,91,90,90.0,A+,Pass,Eligible,8
+ABES139,Deepak Goyal,ECE,Sem 4,Python Programming,15,30,Present,100,66,66,45,45.0,F,Fail,Low Attendance,46
+ABES140,Muskan Sethi,ME,Sem 4,Python Programming,23,56,Present,100,82,82,79,79.0,B,Pass,Eligible,19
+ABES141,Saurabh Mishra,CSE,Sem 3,Computer Networks,26,59,Present,100,89,89,85,85.0,A,Pass,Eligible,13
+ABES142,Aishwarya Pillai,IT,Sem 3,Computer Networks,24,54,Present,100,83,83,78,78.0,B,Pass,Eligible,21
+ABES143,Vivek Kulkarni,ECE,Sem 3,Computer Networks,20,44,Present,100,77,77,64,64.0,C,Pass,Eligible,38
+ABES144,Komal Thakur,ME,Sem 3,Computer Networks,18,0,Absent,100,60,60,18,18.0,AB,Absent,Low Attendance,48
+ABES145,Rajat Verma,CSE,Sem 4,Computer Networks,28,63,Present,100,93,93,91,91.0,A+,Pass,Eligible,7
+ABES146,Preeti Sharma,IT,Sem 4,Computer Networks,23,52,Present,100,81,81,75,75.0,B,Pass,Eligible,27
+ABES147,Mohit Aggarwal,ECE,Sem 4,Computer Networks,16,32,Present,100,71,71,48,48.0,F,Fail,Low Attendance,44
+ABES148,Zoya Khan,CSE,Sem 4,Computer Networks,27,61,Present,100,90,90,88,88.0,A,Pass,Eligible,10
+ABES149,Abhishek Rawat,ME,Sem 4,Computer Networks,19,41,Present,100,76,76,60,60.0,C,Pass,Eligible,40
+ABES150,Sakshi Gupta,ECE,Sem 4,Computer Networks,22,50,Present,100,80,80,72,72.0,B,Pass,Eligible,29

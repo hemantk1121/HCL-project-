@@ -1,0 +1,53 @@
+// ============================================================================
+// DAX Measures for Student Performance and Attendance Dashboard
+// Table Name after importing data/cleaned_student_data.csv: cleaned_student_data
+// ============================================================================
+
+// 1. KPI: Total Students
+Total Students =
+COUNTROWS('cleaned_student_data')
+
+// 2. KPI: Average Marks
+Average Marks =
+ROUND(AVERAGE('cleaned_student_data'[Total_Marks]), 2)
+
+// 3. KPI: Pass Percentage
+Pass Percentage =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS('cleaned_student_data'),
+        'cleaned_student_data'[Result] = "Pass"
+    ),
+    COUNTROWS('cleaned_student_data'),
+    0
+)
+
+// 4. KPI: Average Attendance (divided by 100 if formatted as Percentage, or use directly)
+Average Attendance =
+ROUND(AVERAGE('cleaned_student_data'[Attendance]), 2)
+
+// 5. KPI: Number of Toppers (Percentage >= 90 and Present)
+Number of Toppers =
+CALCULATE(
+    COUNTROWS('cleaned_student_data'),
+    'cleaned_student_data'[Percentage] >= 90,
+    'cleaned_student_data'[Exam_Status] = "Present"
+)
+
+// 6. KPI: Low Attendance Students (Attendance < 75%)
+Low Attendance Students =
+CALCULATE(
+    COUNTROWS('cleaned_student_data'),
+    'cleaned_student_data'[Attendance] < 75
+)
+
+// Helper Measure: Absent Students Count
+Absent Students =
+CALCULATE(
+    COUNTROWS('cleaned_student_data'),
+    'cleaned_student_data'[Exam_Status] = "Absent"
+)
+
+// Helper Measure: Total Marks Sum (used for Top 10 Student Bar Chart)
+Total Marks Value =
+SUM('cleaned_student_data'[Total_Marks])

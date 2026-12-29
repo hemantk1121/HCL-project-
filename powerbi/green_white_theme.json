@@ -1,0 +1,75 @@
+{
+  "name": "Clean White & Green Academic Theme",
+  "dataColors": [
+    "#1B5E20",
+    "#2E7D32",
+    "#43A047",
+    "#66BB6A",
+    "#81C784",
+    "#A5D6A7",
+    "#E57373",
+    "#9E9E9E"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1B5E20",
+  "tableAccent": "#2E7D32",
+  "good": "#2E7D32",
+  "neutral": "#66BB6A",
+  "bad": "#D32F2F",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#C8E6C9" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#1B5E20" } },
+            "fontSize": 13,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F6FAF6" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#1B5E20" } },
+            "fontSize": 26,
+            "fontFamily": "Segoe UI Bold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#4E6E52" } },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    }
+  }
+}
